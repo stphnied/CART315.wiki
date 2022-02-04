@@ -1,7 +1,7 @@
 ## Prototype 01
 
 ### Design Hypothesis
-Can a game with restricted camera movement still give the feeling of spryness to the player?
+Can a game with restricted camera movement still give the feeling of spryness (movement/being active) to the player?
 
 Questions
 1. Do you think the rate of the of the balls being spawned was reasonable? If not, would you increase it or decrease it?
