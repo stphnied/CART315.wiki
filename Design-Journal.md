@@ -1,5 +1,5 @@
 ## Prototype 01
-
+*Please set your display to 16:9 aspect*
 ### Design Hypothesis
 Can a game with restricted camera movement still give the feeling of spryness (movement/being active) to the player?
 
