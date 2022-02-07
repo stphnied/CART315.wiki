@@ -1,0 +1,1 @@
+Access my design Journal [Here](https://github.com/stphnied/CART315/wiki/Design-Journal)
