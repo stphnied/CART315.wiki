@@ -1,1 +1,1 @@
-Access my design Journal [Here](https://github.com/stphnied/CART315/wiki/Design-Journal)
+CART-315 2022
