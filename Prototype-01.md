@@ -11,7 +11,7 @@ Click here to download [DOWNLOAD PROTOTYPE](https://download-directory.github.io
 3. Does obtaining a high score motivates you to perform better? 
 4. Was there anything that you found frustrating while playing?
 
-###Feeback & Reflection
+### Feeback & Reflection
 
 For the first prototype, I created a high-score orientated game where the user had to collect and avoid balls from an edge. The goal of my prototype was to determine if it was possible to create an environment where the player could feel some sort of immediate danger and spryness with a restricted camera. Here are some things that I have discovered from the playtests: 
 
